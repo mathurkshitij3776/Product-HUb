@@ -1,0 +1,5 @@
+{
+  "name": "Realpick: Curated Products & Deals",
+  "description": "A full-stack application built with Next.js and Supabase, featuring product listings, reviews, user authentication, and a complete CRUD interface.",
+  "requestFramePermissions": []
+}

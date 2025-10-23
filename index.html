@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Realpick: Curated Products & Deals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        --background: 0 0% 3.9%;
+        --foreground: 0 0% 98%;
+        --card: 0 0% 3.9%;
+        --card-foreground: 0 0% 98%;
+        --popover: 0 0% 3.9%;
+        --popover-foreground: 0 0% 98%;
+        --primary: 0 0% 98%;
+        --primary-foreground: 0 0% 9%;
+        --secondary: 0 0% 14.9%;
+        --secondary-foreground: 0 0% 98%;
+        --muted: 0 0% 14.9%;
+        --muted-foreground: 0 0% 63.9%;
+        --accent: 0 0% 14.9%;
+        --accent-foreground: 0 0% 98%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 0 0% 14.9%;
+        --input: 0 0% 14.9%;
+        --ring: 0 0% 83.1%;
+        --radius: 0.5rem;
+      }
+      body {
+        background-color: hsl(var(--background));
+        color: hsl(var(--foreground));
+      }
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: hsl(var(--background));
+      }
+      ::-webkit-scrollbar-thumb {
+        background: hsl(var(--secondary));
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: hsl(var(--muted));
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@18.3.1",
+    "react-dom/client": "https://aistudiocdn.com/react-dom@18.3.1/client",
+    "react/jsx-runtime": "https://aistudiocdn.com/react@18.3.1/jsx-runtime",
+    "@radix-ui/react-tabs": "https://aistudiocdn.com/@radix-ui/react-tabs@1.1.0",
+    "@radix-ui/react-dropdown-menu": "https://aistudiocdn.com/@radix-ui/react-dropdown-menu@2.1.1",
+    "@radix-ui/react-avatar": "https://aistudiocdn.com/@radix-ui/react-avatar@1.1.0",
+    "@radix-ui/react-slot": "https://aistudiocdn.com/@radix-ui/react-slot@1.1.0",
+    "@radix-ui/react-label": "https://aistudiocdn.com/@radix-ui/react-label@2.1.0",
+    "next/": "https://aistudiocdn.com/next@14.2.5/",
+    "tailwind-merge": "https://aistudiocdn.com/tailwind-merge@2.3.0",
+    "zod": "https://aistudiocdn.com/zod@3.23.8",
+    "clsx": "https://aistudiocdn.com/clsx@2.1.1",
+    "@supabase/ssr": "https://aistudiocdn.com/@supabase/ssr@0.7.0",
+    "class-variance-authority": "https://aistudiocdn.com/class-variance-authority@0.7.0",
+    "@supabase/supabase-js": "https://aistudiocdn.com/@supabase/supabase-js@2.44.4",
+    "@radix-ui/react-icons": "https://aistudiocdn.com/@radix-ui/react-icons@1.3.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@radix-ui/react-dialog": "https://aistudiocdn.com/@radix-ui/react-dialog@^1.1.15",
+    "@radix-ui/react-select": "https://aistudiocdn.com/@radix-ui/react-select@^2.2.6"
+  }
+}
+</script>
+</head>
+  <body class="bg-background text-foreground font-sans antialiased">
+    <div id="root"></div>
+  </body>
+</html>
